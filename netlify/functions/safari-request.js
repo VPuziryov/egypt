@@ -1,6 +1,6 @@
 'use strict';
 const core=require('./lib/safari.cjs');
-const HEADERS={'Content-Type':'application/json','Cache-Control':'no-store'};
+const HEADERS={'Content-Type':'application/json','Cache-Control':'no-store','X-Robots-Tag':'noindex, nofollow'};
 const reply=(statusCode,data)=>({statusCode,headers:HEADERS,body:JSON.stringify(data)});
 function createHandler(env=process.env,fetcher=(url,options={})=>fetch(url,{...options,signal:AbortSignal.timeout(12000)})){
  const configured=()=>['GOOGLE_SERVICE_ACCOUNT','TELEGRAM_BOT_TOKEN','TELEGRAM_CHAT_ID'].every(k=>Boolean(env[k]));
