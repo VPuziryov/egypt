@@ -1,6 +1,23 @@
 [functions]
   directory = "netlify/functions"
 
+# Exact commercial routes take precedence over the site-wide noindex.
+[[headers]]
+  for = "/safari/en/"
+  [headers.values]
+    Referrer-Policy = "no-referrer"
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    Cache-Control = "no-store"
+
+[[headers]]
+  for = "/safari/ru/"
+  [headers.values]
+    Referrer-Policy = "no-referrer"
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    Cache-Control = "no-store"
+
 [[headers]]
   for = "/*"
   [headers.values]
