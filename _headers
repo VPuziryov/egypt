@@ -1,5 +1,4 @@
 /*
-  X-Robots-Tag: noindex, nofollow
   Cache-Control: public, max-age=31536000
   X-Frame-Options: DENY
   X-Content-Type-Options: nosniff
@@ -47,3 +46,34 @@
 
 /safari/*
   Cache-Control: no-store
+
+# Retain noindex on non-commercial HTML and static assets.
+/
+  X-Robots-Tag: noindex, nofollow
+
+/index.html
+  X-Robots-Tag: noindex, nofollow
+
+/safari/
+  X-Robots-Tag: noindex, nofollow
+
+/safari/index.html
+  X-Robots-Tag: noindex, nofollow
+
+/safari/en/index.html
+  X-Robots-Tag: noindex, nofollow
+
+/safari/ru/index.html
+  X-Robots-Tag: noindex, nofollow
+
+/schedule/*
+  X-Robots-Tag: noindex, nofollow
+
+/safari/assets/*
+  X-Robots-Tag: noindex, nofollow
+
+/schedule/assets/*
+  X-Robots-Tag: noindex, nofollow
+
+/*.jpg
+  X-Robots-Tag: noindex, nofollow
